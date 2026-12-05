@@ -1,10 +1,10 @@
 [[oneAPI_Support]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "f3aeb1d6751a08357fe0812b8844201f9bab1bde"
+git-tree-sha1 = "2dfdaf0a372a7ab96e48890b0814c9867434b1f8"
 libc = "glibc"
 os = "linux"
 
     [[oneAPI_Support.download]]
-    sha256 = "34c6cad699cafc7eb5e7e586c5eb00589606ab28d2439f5b7cc026f701fd3389"
-    url = "https://github.com/JuliaBinaryWrappers/oneAPI_Support_jll.jl/releases/download/oneAPI_Support-v0.11.1+0/oneAPI_Support.v0.11.1.x86_64-linux-gnu-cxx11.tar.gz"
+    sha256 = "5cc4637b6f0cb10a88fd93d03811261cfc21706f44db67e42f5df3b554240e4b"
+    url = "https://github.com/JuliaBinaryWrappers/oneAPI_Support_jll.jl/releases/download/oneAPI_Support-v0.12.0+0/oneAPI_Support.v0.12.0.x86_64-linux-gnu-cxx11.tar.gz"
